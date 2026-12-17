@@ -411,3 +411,10 @@ endpointnaam of schermtekst uit dat project overgenomen**. Draai je liever het
 origineel, gebruik dan de kit daarvoor.
 
 © Werdens Media — alle rechten voorbehouden.
+
+## Gerelateerde projecten
+
+Bekeken als inspiratie voor de opbouw van het dashboard; er is geen code uit die projecten overgenomen.
+
+- [glanceapp/glance](https://github.com/glanceapp/glance) — zelf-gehoste dashboardhub met widgets, in één binary.
+- [homarr-labs/dashboard-icons](https://github.com/homarr-labs/dashboard-icons) — 3.400+ iconen voor dashboards, als SVG/PNG/WEBP via een gratis CDN.
